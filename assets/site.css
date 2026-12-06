@@ -86,12 +86,13 @@ body.open .top nav{display:flex;flex-direction:column;position:absolute;top:64px
 /* v2 12-06: discord, about, contact */
 .kicker-s{font-size:clamp(19px,1.7vw,23px);line-height:1.35;letter-spacing:-.02em;margin:0 0 14px}
 .paper.discord{padding:110px 0;border-top:1px dashed rgba(28,26,35,.3)}
-.about p{max-width:680px}
+.about{display:grid;grid-template-columns:220px 1fr;gap:56px;align-items:start}.about p{max-width:680px}
+.portrait{width:220px;height:220px;object-fit:cover;border-radius:4px;display:block}
 .paper.contact{padding-top:0}.contact-list{list-style:none;padding:0;margin:20px 0 0}
 .contact-list li{display:grid;grid-template-columns:100px 1fr;gap:16px;padding:12px 0;border-bottom:1px dashed rgba(28,26,35,.25);align-items:baseline}
 .foot{grid-template-columns:1.1fr 1.3fr 1fr 1fr 1.2fr}.foot-col a{overflow-wrap:anywhere}
 @media (max-width:1100px){.foot{grid-template-columns:1fr 1fr 1fr}.foot-mark{display:none!important}}
-@media (max-width:760px){.foot{grid-template-columns:1fr 1fr}.paper.discord{padding:72px 0}}
+@media (max-width:760px){.about{grid-template-columns:1fr;gap:28px}.foot{grid-template-columns:1fr 1fr}.paper.discord{padding:72px 0}}
 .grid .cell:last-child:nth-child(3n+2){grid-column:span 2}
 @media (max-width:760px){.grid .cell:last-child:nth-child(3n+2){grid-column:auto}}
 /* v3: faq, cite */
@@ -101,10 +102,3 @@ body.open .top nav{display:flex;flex-direction:column;position:absolute;top:64px
 .bib{background:var(--ink);color:#f2eff6;font:13.5px/1.6 var(--mono);padding:20px 22px;overflow-x:auto;white-space:pre;margin:0}
 .plain{font-size:17px;max-width:68ch;overflow-wrap:anywhere}
 .doi{display:inline-flex;font:600 13px/1 var(--mono);text-decoration:none;border-radius:4px;overflow:hidden}.doi span{background:#555;color:#fff;padding:6px 8px}.doi b{background:#1f73b7;color:#fff;padding:6px 8px;font-weight:600}
-/* v2.1 12-06: footer email never wraps; its column grows, and gets its own row when narrow */
-.foot{grid-template-columns:1.1fr 1.3fr 1fr 1fr minmax(max-content,1.2fr)}
-.foot-col a.email{white-space:nowrap;overflow-wrap:normal;font-size:clamp(13px,1vw + 9px,14px)}
-@media (max-width:1100px){.foot{grid-template-columns:1fr 1fr minmax(max-content,1fr)}.foot>.foot-col:nth-child(2){grid-column:1/-1;border-bottom:1px solid var(--line)}}
-@media (max-width:760px){.foot{grid-template-columns:1fr 1fr}.foot>.foot-contact{grid-column:1/-1;border-top:1px solid var(--line)}}
-@media (max-width:360px){.foot>div{padding:32px 22px}}
-@media (max-width:480px){.contact-list li{grid-template-columns:1fr;gap:4px}.contact-list a{white-space:nowrap}}
