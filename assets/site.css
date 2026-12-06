@@ -80,3 +80,6 @@ body.open .top nav{display:flex;flex-direction:column;position:absolute;top:64px
 .two,.split{grid-template-columns:1fr;gap:28px}.grid{grid-template-columns:1fr}.cell{min-height:0}.tiles{grid-template-columns:1fr;padding:48px 22px}.pagehead .tiles{grid-template-columns:1fr}
 .paper,.glow{padding:72px 0}.chartbox{padding:8px 4px 4px}.log li{grid-template-columns:1fr;gap:6px}.days{columns:2}
 .foot{grid-template-columns:1fr 1fr}.foot-mark{display:none!important}.sunset{padding:100px 0}}
+/* 5 hero stats, no gaps at any width (12-06) */
+.stats{display:flex!important;flex-wrap:wrap}.stats>*{flex:1 1 180px}
+@media (max-width:700px){.stats>*{flex:1 1 40%}}
