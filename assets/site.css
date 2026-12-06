@@ -95,3 +95,10 @@ body.open .top nav{display:flex;flex-direction:column;position:absolute;top:64px
 @media (max-width:760px){.about{grid-template-columns:1fr;gap:28px}.foot{grid-template-columns:1fr 1fr}.paper.discord{padding:72px 0}}
 .grid .cell:last-child:nth-child(3n+2){grid-column:span 2}
 @media (max-width:760px){.grid .cell:last-child:nth-child(3n+2){grid-column:auto}}
+/* v3: faq, cite */
+.faq{max-width:820px}.qa{padding:28px 0;border-top:1px dashed rgba(28,26,35,.3)}.qa:first-child{border-top:0;padding-top:0}
+.qa h3{margin:0 0 10px;font-size:22px;letter-spacing:-.02em}.qa p{margin:0;max-width:68ch}
+.cite{max-width:860px}.cite h2{margin-top:44px}.cite h2:first-of-type{margin-top:0}
+.bib{background:var(--ink);color:#f2eff6;font:13.5px/1.6 var(--mono);padding:20px 22px;overflow-x:auto;white-space:pre;margin:0}
+.plain{font-size:17px;max-width:68ch;overflow-wrap:anywhere}
+.doi{display:inline-flex;font:600 13px/1 var(--mono);text-decoration:none;border-radius:4px;overflow:hidden}.doi span{background:#555;color:#fff;padding:6px 8px}.doi b{background:#1f73b7;color:#fff;padding:6px 8px;font-weight:600}
