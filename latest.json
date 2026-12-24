@@ -1,20 +1,20 @@
 {
- "date": "2026-12-23",
- "day": 91,
+ "date": "2026-12-24",
+ "day": 92,
  "model": "Claude Opus 5.5",
  "opus": {
-  "score": 0.5844,
-  "wilson_lo": 0.472883,
-  "wilson_hi": 0.687896,
+  "score": 0.6494,
+  "wilson_lo": 0.538042,
+  "wilson_hi": 0.746559,
   "n": 77,
   "errors": 1
  },
  "launch_week_mean": 0.58391,
  "fable": {
   "model": "Claude Fable 5.2",
-  "day": 44,
-  "date": "2026-12-23",
-  "score": 0.859,
+  "day": 45,
+  "date": "2026-12-24",
+  "score": 0.8333,
   "n": 78,
   "errors": 0
  },
@@ -24,6 +24,6 @@
   "daily": "https://livenerf.org/data/daily.csv",
   "fable52_bridge": "https://livenerf.org/data/fable52_bridge.csv"
  },
- "permalink": "https://livenerf.org/day/2026-12-23/",
+ "permalink": "https://livenerf.org/day/2026-12-24/",
  "feed": "https://livenerf.org/feed.xml"
 }
